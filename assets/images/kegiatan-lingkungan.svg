@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#e2e8f0"/>
+  <rect x="0" y="340" width="800" height="160" fill="#94a3b8"/>
+  <rect x="120" y="110" width="560" height="240" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="120" y="110" width="560" height="44" rx="8" fill="#0b4f8a"/>
+  <text x="400" y="138" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">PUSDIKLAT BPS RI — JAKARTA SELATAN</text>
+  <rect x="160" y="178" width="90" height="65" rx="4" fill="#bae6fd"/>
+  <rect x="275" y="178" width="90" height="65" rx="4" fill="#bae6fd"/>
+  <rect x="435" y="178" width="90" height="65" rx="4" fill="#bae6fd"/>
+  <rect x="550" y="178" width="90" height="65" rx="4" fill="#bae6fd"/>
+  <rect x="355" y="260" width="90" height="90" rx="4" fill="#0d9488"/>
+  <text x="400" y="425" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Lingkungan Kantor Pusdiklat BPS RI (Jagakarsa)</text>
+</svg>

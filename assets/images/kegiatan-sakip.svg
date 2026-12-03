@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#eef3f9"/>
+  <rect x="80" y="65" width="640" height="370" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="115" y="95" width="570" height="195" rx="10" fill="#0b4f8a"/>
+  <text x="400" y="168" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">Workshop SAKIP &amp; Dokumentasi Diklat</text>
+  <text x="400" y="205" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="15">Sistem Akuntabilitas Kinerja Instansi Pemerintah • Pusdiklat BPS RI</text>
+  <rect x="145" y="315" width="240" height="82" rx="8" fill="#f1f5f9"/>
+  <text x="265" y="352" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Dokumentasi Presentasi</text>
+  <text x="265" y="376" text-anchor="middle" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Peserta Pelatihan Pusdiklat</text>
+  <rect x="415" y="315" width="240" height="82" rx="8" fill="#f1f5f9"/>
+  <text x="535" y="352" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Penyusunan Sertifikat</text>
+  <text x="535" y="376" text-anchor="middle" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Penyisipan Foto di MS Word</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="80" y="60" width="640" height="380" rx="16" fill="#ffffff" stroke="#dbe4f0" stroke-width="2"/>
+  <rect x="140" y="100" width="520" height="160" rx="10" fill="#0b4f8a"/>
+  <text x="400" y="165" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Briefing &amp; Pembagian Tugas Tim</text>
+  <text x="400" y="200" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="15">Perencanaan Modul Website Presensi Magang (3 Anggota)</text>
+  <circle cx="240" cy="335" r="34" fill="#0d9488"/>
+  <circle cx="400" cy="335" r="34" fill="#1976d2"/>
+  <circle cx="560" cy="335" r="34" fill="#d97706"/>
+  <text x="240" y="395" text-anchor="middle" fill="#334155" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Gilang (UI Peserta)</text>
+  <text x="400" y="395" text-anchor="middle" fill="#334155" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Rekan Tim 1</text>
+  <text x="560" y="395" text-anchor="middle" fill="#334155" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Rekan Tim 2</text>
+</svg>

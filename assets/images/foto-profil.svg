@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b4f8a"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="36" fill="url(#bgGrad)"/>
+  <circle cx="120" cy="92" r="40" fill="#f8fafc"/>
+  <path d="M52 208 C52 158 188 158 188 208" fill="#f8fafc"/>
+  <text x="120" y="226" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">GILANG DIANTA R. • XI RPL</text>
+</svg>

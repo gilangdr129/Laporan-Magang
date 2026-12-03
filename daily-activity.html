@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Activity | Laporan Magang - Gilang Dianta Ramadhan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo-bps.jpg" alt="Logo Pusdiklat BPS RI" style="width: 40px; height: 40px; border-radius: 10px; object-fit: contain; background: #ffffff; padding: 2px;" />
+        <div class="brand-text">
+          Pusdiklat BPS RI
+          <span>Laporan Magang</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="biodata-perusahaan.html">Biodata Perusahaan</a></li>
+        <li><a href="daily-activity.html" class="active">Daily Activity</a></li>
+        <li><a href="dokumentasi.html">Dokumentasi</a></li>
+        <li><a href="tentang-kami.html">Tentang Saya</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" title="Ubah Tema">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Beranda</a> <span>/</span> <span>Daily Activity</span>
+      </div>
+      <h1>Daily Activity (Jurnal Kegiatan)</h1>
+      <p>
+        Jurnal kegiatan harian selama 2 bulan magang di Pusdiklat BPS RI (1 Oktober – 30 November 2026) beserta penempatan divisi Server &amp; Arsip dan ringkasan mingguan.
+      </p>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="display: grid; gap: 2rem;">
+
+      <!-- Divisi Tempat Bekerja & Pengalaman -->
+      <section class="grid-2 reveal">
+        <div class="card">
+          <span class="tag tag-primary" style="margin-bottom: 0.75rem;">Divisi Penempatan</span>
+          <h2 class="section-title">Divisi / Bagian Tempat Bekerja</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 0.9rem;">
+            Selama masa praktik kerja lapangan dari 1 Oktober hingga 30 November 2026, penempatan utama saya berada di bagian <strong>Server (Infrastruktur &amp; Dukungan TI)</strong>.
+          </p>
+          <div class="callout amber">
+            <strong>Penugasan Khusus ke Divisi Arsip:</strong><br />
+            Pada hari <strong>Selasa, 13 Oktober 2026</strong>, saya sempat dipindahkan sementara ke bagian <strong>Arsip</strong> untuk membantu penyortiran, pelabelan, dan penataan berkas-berkas kearsipan instansi.
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-accent" style="margin-bottom: 0.75rem;">Pengalaman Kerja</span>
+          <h2 class="section-title">Aktivitas &amp; Pengalaman Selama Magang</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 0.85rem;">
+            Bekerja di Pusdiklat BPS RI melatih kedisiplinan, kerja sama tim dalam proyek Website Presensi Magang, serta ketelitian dalam tugas pendukung kediklatan.
+          </p>
+          <p style="color: var(--text-secondary);">
+            Tugas-tugas lain yang diberikan meliputi menyisipkan foto peserta pelatihan ke sertifikat Microsoft Word, mendokumentasikan presentasi peserta pelatihan, dan mengikuti workshop mengenai <strong>SAKIP</strong>.
+          </p>
+        </div>
+      </section>
+
+      <!-- Jurnal Daily Activity (26 Entri) -->
+      <section class="card reveal">
+        <span class="tag tag-primary" style="margin-bottom: 0.75rem;">Jurnal Harian (26 Entri)</span>
+        <h2 class="section-title">Tabel Daily Activity (1 Oktober – 30 November 2026)</h2>
+        <p class="section-desc">
+          Klik salah satu baris untuk membuka modal detail aktivitas. Gunakan filter bulan/divisi atau pencarian kata kunci di bawah.
+        </p>
+
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-btn active" data-filter="all" type="button">Semua</button>
+            <button class="filter-btn" data-filter="oktober" type="button">Oktober 2026</button>
+            <button class="filter-btn" data-filter="november" type="button">November 2026</button>
+            <button class="filter-btn" data-filter="server" type="button">Divisi Server</button>
+            <button class="filter-btn" data-filter="arsip" type="button">Divisi Arsip</button>
+          </div>
+          <input
+            type="search"
+            id="activitySearch"
+            class="search-input"
+            placeholder="Cari aktivitas, tanggal, atau kata kunci..."
+            aria-label="Cari aktivitas magang"
+          />
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+          <span id="dailyCount" class="activity-count">Menampilkan 26 entri kegiatan</span>
+          <span style="font-size: 0.82rem; color: var(--text-muted);">Tips: Klik baris untuk melihat detail</span>
+        </div>
+
+        <div class="table-wrap">
+          <table class="activity-table">
+            <thead>
+              <tr>
+                <th style="width: 13%;">Tanggal</th>
+                <th style="width: 10%;">Hari</th>
+                <th style="width: 22%;">Aktivitas</th>
+                <th style="width: 32%;">Deskripsi</th>
+                <th style="width: 23%;">Hasil</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="daily-row" data-category="oktober server">
+                <td>01 Okt 2026</td>
+                <td>Kamis</td>
+                <td>Orientasi &amp; Pengenalan Lingkungan Kerja</td>
+                <td>Mengikuti pengarahan awal tata tertib magang, perkenalan dengan pembimbing industri serta staf bagian Server, dan peninjauan lingkungan Pusdiklat BPS RI.</td>
+                <td>Memahami budaya kerja instansi, aturan magang, dan struktur divisi penempatan.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>02 Okt 2026</td>
+                <td>Jumat</td>
+                <td>Briefing Awal Tugas &amp; Kebutuhan Kerja</td>
+                <td>Menerima penjelasan mengenai alur kerja di divisi Server, tugas pendukung operasional diklat, serta gambaran awal rencana digitalisasi presensi magang.</td>
+                <td>Memahami prioritas tugas harian serta gambaran kebutuhan awal sistem presensi.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>05 Okt 2026</td>
+                <td>Senin</td>
+                <td>Membantu Mengecek Kesiapan Perangkat Kelas Pelatihan</td>
+                <td>Membantu tim TI memeriksa kesiapan perangkat komputer, proyektor, dan perlengkapan teknis di ruang kelas sebelum sesi pelatihan berlangsung.</td>
+                <td>Perangkat kelas pelatihan siap digunakan dengan baik tanpa kendala teknis.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>07 Okt 2026</td>
+                <td>Rabu</td>
+                <td>Membantu Merapikan Data Peserta Pelatihan</td>
+                <td>Membantu tim dalam memeriksa, mengelompokkan, dan merapikan data peserta pelatihan agar tersusun rapi secara digital.</td>
+                <td>Data peserta pelatihan tertata lebih rapi dan siap digunakan untuk keperluan diklat.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>09 Okt 2026</td>
+                <td>Jumat</td>
+                <td>Membantu Menyiapkan Dokumen &amp; Perlengkapan Pelatihan</td>
+                <td>Membantu tim menyiapkan berkas dokumen administrasi serta perlengkapan pendukung yang dibutuhkan peserta pelatihan.</td>
+                <td>Dokumen dan perlengkapan pelatihan tersiapkan dengan lengkap sebelum kegiatan berlangsung.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>12 Okt 2026</td>
+                <td>Senin</td>
+                <td>Membantu Mengelola Berkas &amp; Data Peserta Pelatihan</td>
+                <td>Membantu mengelola berkas administrasi dan pembaruan data peserta pelatihan yang mengikuti program diklat di Pusdiklat BPS.</td>
+                <td>Berkas dan data peserta pelatihan terkelola dengan tertib dan akurat.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober arsip">
+                <td>13 Okt 2026</td>
+                <td>Selasa</td>
+                <td>Membantu Merapikan &amp; Mengarsipkan Dokumen</td>
+                <td>Dipindahkan sementara ke bagian Arsip untuk membantu menyortir, merapikan, dan mengarsipkan dokumen-dokumen instansi.</td>
+                <td>Dokumen fisik tersusun rapi sesuai klasifikasi arsip dan mudah ditelusuri kembali.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>15 Okt 2026</td>
+                <td>Kamis</td>
+                <td>Menganalisis Kebutuhan Presensi Magang Digital</td>
+                <td>Melakukan analisis kebutuhan fitur aplikasi presensi magang digital untuk menggantikan pencatatan manual di pos satpam.</td>
+                <td>Daftar kebutuhan fitur sisi peserta magang tersusun sebagai acuan pengembangan.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>19 Okt 2026</td>
+                <td>Senin</td>
+                <td>Merancang Tampilan (UI) Halaman Peserta untuk HP</td>
+                <td>Merancang tata letak antarmuka (UI) halaman peserta magang agar nyaman, responsif, dan mudah digunakan melalui layar HP.</td>
+                <td>Rancangan UI mobile-friendly halaman peserta magang siap diimplementasikan.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>21 Okt 2026</td>
+                <td>Rabu</td>
+                <td>Mempelajari Next.js dan Supabase untuk Aplikasi</td>
+                <td>Mempelajari konsep dasar framework Next.js (.tsx) serta integrasi database dan autentikasi menggunakan platform Supabase.</td>
+                <td>Mampu menggunakan komponen Next.js dan memahami koneksi dasar ke Supabase.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>22 Okt 2026</td>
+                <td>Kamis</td>
+                <td>Mendokumentasikan Presentasi Peserta Pelatihan</td>
+                <td>Mendokumentasikan sesi presentasi dari para peserta pelatihan di ruang kelas sebagai bahan arsip dan publikasi kegiatan diklat Pusdiklat BPS RI.</td>
+                <td>Dokumentasi foto kegiatan presentasi peserta pelatihan tersimpan rapi dan lengkap.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>23 Okt 2026</td>
+                <td>Jumat</td>
+                <td>Mengikuti Workshop SAKIP</td>
+                <td>Mengikuti dan membantu kebutuhan teknis pelaksanaan workshop mengenai Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP).</td>
+                <td>Memperoleh pemahaman mengenai tata kelola akuntabilitas kinerja instansi pemerintah.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>26 Okt 2026</td>
+                <td>Senin</td>
+                <td>Membuat Halaman Login dan Registrasi Peserta</td>
+                <td>Mengimplementasikan halaman login dan registrasi akun peserta magang dengan validasi input yang terhubung ke autentikasi.</td>
+                <td>Peserta magang dapat mendaftar dan masuk ke sistem aplikasi secara aman.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>28 Okt 2026</td>
+                <td>Rabu</td>
+                <td>Membuat Presensi Masuk/Pulang &amp; Selfie Kamera</td>
+                <td>Membangun fitur presensi masuk dan pulang yang dilengkapi pengambilan foto selfie langsung melalui kamera perangkat.</td>
+                <td>Fitur absen masuk/pulang beserta verifikasi kamera selfie berfungsi dengan baik.</td>
+              </tr>
+              <tr class="daily-row" data-category="oktober server">
+                <td>30 Okt 2026</td>
+                <td>Jumat</td>
+                <td>Membuat Validasi GPS &amp; Simpan Foto ke Google Drive</td>
+                <td>Mengimplementasikan validasi koordinat GPS radius kantor Pusdiklat BPS serta penyimpanan foto selfie absensi ke Google Drive.</td>
+                <td>Presensi hanya dapat dilakukan di area kantor dan foto tersimpan otomatis di Google Drive.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>02 Nov 2026</td>
+                <td>Senin</td>
+                <td>Membuat Pulang Otomatis &amp; Riwayat Presensi</td>
+                <td>Mengembangkan mekanisme status pulang otomatis serta halaman riwayat presensi untuk melihat catatan kehadiran harian peserta.</td>
+                <td>Peserta dapat memantau riwayat absensi secara kronologis dengan status yang jelas.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>03 Nov 2026</td>
+                <td>Selasa</td>
+                <td>Membuat Pengajuan Izin/Sakit &amp; Profil Peserta</td>
+                <td>Membangun menu Izin dan Sakit beserta unggah lampiran serta halaman Profil Peserta untuk mengelola data pribadi dan password.</td>
+                <td>Fitur pengajuan izin/sakit dan pengelolaan profil akun peserta selesai dibuat.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>05 Nov 2026</td>
+                <td>Kamis</td>
+                <td>Menguji Alur Presensi di HP dan Desktop</td>
+                <td>Melakukan pengujian menyeluruh alur presensi masuk, pulang, izin, dan profil baik melalui browser HP maupun desktop.</td>
+                <td>Alur utama presensi teruji di dua jenis perangkat dan temuan kendala berhasil dicatat.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>09 Nov 2026</td>
+                <td>Senin</td>
+                <td>Menyiapkan Database Supabase &amp; Deployment Vercel</td>
+                <td>Mengonfigurasi tabel produksi pada database Supabase serta melakukan deployment aplikasi presensi magang ke platform Vercel.</td>
+                <td>Aplikasi berhasil di-deploy ke Vercel dan terhubung ke database Supabase produksi.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>11 Nov 2026</td>
+                <td>Rabu</td>
+                <td>Memperbaiki Masalah GPS &amp; Unggah Foto Setelah Deploy</td>
+                <td>Menangani kendala izin GPS dan proses unggah foto selfie yang muncul pada lingkungan produksi setelah aplikasi di-deploy.</td>
+                <td>Validasi GPS dan unggah foto pada versi live berjalan lancar tanpa error.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>13 Nov 2026</td>
+                <td>Jumat</td>
+                <td>Memperbaiki Tampilan Presensi Agar Nyaman di HP</td>
+                <td>Menyesuaikan ukuran elemen, jarak antar tombol, dan tata letak kartu presensi agar lebih nyaman diakses melalui layar ponsel.</td>
+                <td>Tampilan presensi di perangkat mobile menjadi lebih rapi dan responsif.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>16 Nov 2026</td>
+                <td>Senin</td>
+                <td>Mengevaluasi Aplikasi Bersama Pembimbing</td>
+                <td>Mempresentasikan progres aplikasi presensi magang kepada pembimbing industri untuk mendapatkan evaluasi dan masukan perbaikan.</td>
+                <td>Diperoleh daftar catatan evaluasi dan saran penyempurnaan dari pembimbing.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>18 Nov 2026</td>
+                <td>Rabu</td>
+                <td>Merapikan Desain Halaman Beranda Peserta</td>
+                <td>Memperbaiki tata letak banner sambutan, kartu ringkasan presensi, peta lokasi, dan daftar mentor pada halaman Beranda Peserta.</td>
+                <td>Halaman Beranda Peserta tampil lebih bersih, informatif, dan konsisten.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>20 Nov 2026</td>
+                <td>Jumat</td>
+                <td>Menguji Tampilan Mode Terang dan Gelap</td>
+                <td>Melakukan pengujian kontras warna, keterbacaan teks, dan ikon pada tampilan mode terang maupun mode gelap di seluruh halaman.</td>
+                <td>Tampilan mode terang dan gelap berfungsi konsisten serta nyaman dilihat.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>25 Nov 2026</td>
+                <td>Rabu</td>
+                <td>Menyiapkan Bahan Presentasi Bagian Presensi</td>
+                <td>Menyusun materi dan poin-poin demo untuk mempresentasikan alur kerja bagian presensi peserta magang kepada pembimbing.</td>
+                <td>Bahan presentasi dan skenario demo bagian presensi peserta siap digunakan.</td>
+              </tr>
+              <tr class="daily-row" data-category="november server">
+                <td>30 Nov 2026</td>
+                <td>Senin</td>
+                <td>Merapikan Dokumentasi &amp; Menyempurnakan Fitur Presensi</td>
+                <td>Melakukan penyempurnaan akhir fitur presensi berdasarkan hasil demo serta merapikan dokumentasi proyek di akhir periode magang.</td>
+                <td>Fitur presensi peserta dan dokumentasi proyek selesai dengan hasil optimal.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Ringkasan Mingguan (Timeline) -->
+      <section class="card reveal">
+        <span class="tag tag-accent" style="margin-bottom: 0.75rem;">Timeline Mingguan</span>
+        <h2 class="section-title">Ringkasan Kegiatan Per Minggu (Minggu 1 – 9)</h2>
+        <div class="timeline" id="activityTimeline" style="margin-top: 1rem;">
+          <article class="timeline-item card" data-category="oktober server">
+            <strong>Minggu 1 (1 – 2 Okt 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Orientasi lingkungan kerja Pusdiklat BPS RI dan briefing awal tugas di divisi Server.</p>
+          </article>
+          <article class="timeline-item card" data-category="oktober server">
+            <strong>Minggu 2 (5 – 9 Okt 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Membantu mengecek kesiapan perangkat kelas pelatihan, menyisipkan foto sertifikat di MS Word (6 Okt), merapikan data peserta, serta menyiapkan dokumen dan perlengkapan pelatihan.</p>
+          </article>
+          <article class="timeline-item highlight card" data-category="oktober server arsip">
+            <strong>Minggu 3 (12 – 16 Okt 2026) &bull; Server &amp; Arsip (13 Okt)</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Mengelola berkas peserta pelatihan, penugasan ke bagian Arsip pada Selasa, 13 Oktober 2026, serta analisis kebutuhan dan alur presensi masuk/pulang digital.</p>
+          </article>
+          <article class="timeline-item card" data-category="oktober server">
+            <strong>Minggu 4 (19 – 23 Okt 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Merancang UI halaman peserta untuk HP, mempelajari Next.js &amp; Supabase, mendokumentasikan presentasi peserta pelatihan (22 Okt), serta mengikuti Workshop SAKIP (23 Okt).</p>
+          </article>
+          <article class="timeline-item card" data-category="oktober server">
+            <strong>Minggu 5 (26 – 30 Okt 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Membuat halaman login/registrasi, tampilan beranda dan navigasi peserta, presensi masuk/pulang beserta selfie kamera, validasi GPS, serta simpan foto ke Google Drive.</p>
+          </article>
+          <article class="timeline-item card" data-category="november server">
+            <strong>Minggu 6 (2 – 6 Nov 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Membuat pulang otomatis, riwayat presensi, pengajuan izin/sakit, profil peserta, notifikasi, serta pengujian alur presensi di HP dan desktop.</p>
+          </article>
+          <article class="timeline-item card" data-category="november server">
+            <strong>Minggu 7 (9 – 13 Nov 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Menyiapkan database Supabase &amp; deployment Vercel, menguji aplikasi setelah deploy, memperbaiki masalah GPS/unggah foto, serta merapikan tampilan HP.</p>
+          </article>
+          <article class="timeline-item card" data-category="november server">
+            <strong>Minggu 8 (16 – 20 Nov 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Evaluasi dan perbaikan aplikasi bersama pembimbing, merapikan desain beranda peserta, tombol presensi adaptif, serta uji mode terang dan gelap.</p>
+          </article>
+          <article class="timeline-item card" data-category="november server">
+            <strong>Minggu 9 (23 – 30 Nov 2026) &bull; Divisi Server</strong>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Uji ulang seluruh alur presensi, menyiapkan bahan presentasi &amp; demo presensi, mencatat masukan, serta merapikan dokumentasi dan fitur akhir.</p>
+          </article>
+        </div>
+
+        <p id="activityEmpty" style="display: none; text-align: center; color: var(--text-muted); padding: 1.5rem;">
+          Tidak ada kegiatan yang cocok dengan filter atau kata kunci pencarian.
+        </p>
+      </section>
+
+      <div class="page-pager">
+        <a href="biodata-perusahaan.html" class="btn btn-outline">← Biodata Perusahaan</a>
+        <a href="dokumentasi.html" class="btn btn-primary">Lanjut ke Dokumentasi →</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal Detail Aktivitas -->
+  <div class="lightbox" id="activityModal" role="dialog" aria-modal="true" aria-labelledby="activityModalTitle">
+    <div class="lightbox-content" style="max-width: 620px;">
+      <div class="lightbox-header">
+        <div>
+          <span id="activityModalDate" class="tag tag-primary" style="margin-bottom: 0.25rem;">Tanggal</span>
+          <h3 id="activityModalTitle" style="font-size: 1.1rem;">Detail Aktivitas</h3>
+        </div>
+        <button class="icon-btn" id="activityModalClose" type="button" aria-label="Tutup">✕</button>
+      </div>
+      <div style="padding: 1.25rem; display: grid; gap: 1rem;">
+        <div>
+          <strong style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase;">Deskripsi Pekerjaan</strong>
+          <p id="activityModalDesc" style="margin-top: 0.25rem; color: var(--text-secondary);"></p>
+        </div>
+        <div class="callout">
+          <strong style="font-size: 0.85rem; text-transform: uppercase;">Hasil / Kompetensi yang Diperoleh</strong>
+          <p id="activityModalResult" style="margin-top: 0.25rem;"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>SMKN 20 Jakarta</strong> &bull; Gilang Dianta Ramadhan (XI RPL / NIS 14438) &bull; 2026</div>
+      <div>Kontak: gilang.dianta@example.sch.id &bull; Pusdiklat BPS RI</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

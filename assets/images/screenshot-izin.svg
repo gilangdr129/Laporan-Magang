@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="0" y="0" width="190" height="500" fill="#0b4f8a"/>
+  <text x="22" y="38" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Presensi Magang</text>
+  <text x="28" y="87" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Beranda</text>
+  <text x="28" y="128" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Kehadiran</text>
+  <rect x="14" y="142" width="162" height="36" rx="8" fill="#1976d2"/>
+  <text x="28" y="165" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Izin dan Sakit</text>
+  <text x="28" y="200" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Laporan Magang</text>
+  <text x="28" y="236" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Riwayat Kegiatan</text>
+  <text x="28" y="272" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Profil Peserta</text>
+
+  <text x="218" y="42" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">Pengajuan Izin &amp; Sakit</text>
+
+  <rect x="218" y="64" width="560" height="248" rx="10" fill="#ffffff" stroke="#dbe4f0"/>
+  <text x="234" y="92" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Form Pengajuan</text>
+  <rect x="234" y="106" width="250" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="246" y="128" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Jenis: Izin / Sakit</text>
+  <rect x="502" y="106" width="124" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="514" y="128" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Tgl Mulai</text>
+  <rect x="638" y="106" width="124" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="650" y="128" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Tgl Selesai</text>
+  <rect x="234" y="152" width="528" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="246" y="174" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Lampiran (Opsional: File atau Foto Surat)</text>
+  <rect x="234" y="198" width="528" height="58" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="246" y="220" fill="#475569" font-family="Segoe UI, sans-serif" font-size="12">Alasan pengajuan izin/sakit...</text>
+  <rect x="234" y="268" width="150" height="32" rx="8" fill="#0d9488"/>
+  <text x="256" y="289" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Kirim Pengajuan</text>
+
+  <rect x="218" y="328" width="560" height="148" rx="10" fill="#ffffff" stroke="#dbe4f0"/>
+  <text x="234" y="356" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Total Daftar Pengajuan Selama Magang</text>
+  <rect x="234" y="374" width="528" height="36" rx="6" fill="#f8fafc"/>
+  <text x="246" y="397" fill="#334155" font-family="Segoe UI, sans-serif" font-size="12">14 Okt 2026 • Izin Keperluan Sekolah • Status: Disetujui</text>
+  <rect x="234" y="420" width="528" height="36" rx="6" fill="#f8fafc"/>
+  <text x="246" y="443" fill="#334155" font-family="Segoe UI, sans-serif" font-size="12">04 Nov 2026 • Sakit • Status: Disetujui</text>
+</svg>

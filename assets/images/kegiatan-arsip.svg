@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#fef3c7"/>
+  <rect x="90" y="70" width="620" height="360" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="3"/>
+  <text x="400" y="122" text-anchor="middle" fill="#92400e" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Penugasan Divisi Arsip • 13 Oktober 2026</text>
+  <rect x="150" y="160" width="140" height="190" rx="8" fill="#0b4f8a"/>
+  <rect x="330" y="160" width="140" height="190" rx="8" fill="#0d9488"/>
+  <rect x="510" y="160" width="140" height="190" rx="8" fill="#d97706"/>
+  <text x="220" y="260" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Box Arsip A</text>
+  <text x="400" y="260" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Box Arsip B</text>
+  <text x="580" y="260" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Box Arsip C</text>
+  <text x="400" y="396" text-anchor="middle" fill="#475569" font-family="Segoe UI, sans-serif" font-size="14">Penyortiran, Pelabelan, dan Penataan Berkas Kearsipan</text>
+</svg>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Saya | Laporan Magang - Gilang Dianta Ramadhan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo-bps.jpg" alt="Logo Pusdiklat BPS RI" style="width: 40px; height: 40px; border-radius: 10px; object-fit: contain; background: #ffffff; padding: 2px;" />
+        <div class="brand-text">
+          Pusdiklat BPS RI
+          <span>Laporan Magang</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="biodata-perusahaan.html">Biodata Perusahaan</a></li>
+        <li><a href="daily-activity.html">Daily Activity</a></li>
+        <li><a href="dokumentasi.html">Dokumentasi</a></li>
+        <li><a href="tentang-kami.html" class="active">Tentang Saya</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" title="Ubah Tema">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Beranda</a> <span>/</span> <span>Tentang Saya</span>
+      </div>
+      <h1>Tentang Saya (Profil Siswa &amp; Kompetensi)</h1>
+      <p>
+        Profil peserta didik SMKN 20 Jakarta, kompetensi yang dikuasai, software yang digunakan, serta pembelajaran selama magang.
+      </p>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="display: grid; gap: 2rem;">
+
+      <!-- Profil Siswa (Portfolio Style) -->
+      <section class="card reveal">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem;">
+          <img src="assets/images/foto-profil.jpg" alt="Foto Profil Gilang Dianta Ramadhan" style="width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border-color);" />
+          <div>
+            <span class="tag tag-primary" style="margin-bottom: 0.45rem;">Profil Peserta Didik</span>
+            <h2 class="section-title" style="margin-bottom: 0.2rem;">Gilang Dianta Ramadhan</h2>
+            <p style="color: var(--text-secondary);">
+              Siswa Kelas XI Rekayasa Perangkat Lunak (RPL) &bull; <strong>SMKN 20 Jakarta</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="identity-list">
+            <div class="identity-item">
+              <span class="identity-label">Nama Lengkap</span>
+              <span class="identity-value">Gilang Dianta Ramadhan</span>
+            </div>
+            <div class="identity-item">
+              <span class="identity-label">Nomor Induk Siswa (NIS)</span>
+              <span class="identity-value">14438</span>
+            </div>
+            <div class="identity-item">
+              <span class="identity-label">Tempat, Tanggal Lahir</span>
+              <span class="identity-value">12 September 2009</span>
+            </div>
+            <div class="identity-item">
+              <span class="identity-label">Jenis Kelamin / Agama</span>
+              <span class="identity-value">Laki-laki &bull; Islam</span>
+            </div>
+          </div>
+
+          <div class="identity-list">
+            <div class="identity-item">
+              <span class="identity-label">Kelas &amp; Jurusan</span>
+              <span class="identity-value">XI Rekayasa Perangkat Lunak (RPL)</span>
+            </div>
+            <div class="identity-item">
+              <span class="identity-label">Nama Sekolah</span>
+              <span class="identity-value">SMKN 20 Jakarta</span>
+            </div>
+            <div class="identity-item">
+              <span class="identity-label">Tempat Magang</span>
+              <span class="identity-value">Pusdiklat BPS RI (1 Okt – 30 Nov 2026)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bidang Kompetensi & Software yang Digunakan -->
+      <section class="grid-2 reveal">
+        <div class="card">
+          <span class="tag tag-accent" style="margin-bottom: 0.75rem;">Kompetensi &amp; Tools</span>
+          <h2 class="section-title">Bidang Kompetensi &amp; Software</h2>
+          <p style="color: var(--text-secondary); margin-bottom: 0.9rem;">
+            Kompetensi utama di bidang pengembangan antarmuka web (<em>Frontend Web Development</em>), kolaborasi proyek berbasis Git, serta administrasi dokumen digital.
+          </p>
+          <div class="tag-list">
+            <span class="tag tag-primary">HTML5</span>
+            <span class="tag tag-primary">CSS3 &amp; Responsive Design</span>
+            <span class="tag tag-primary">JavaScript</span>
+            <span class="tag tag-accent">TypeScript (.tsx)</span>
+            <span class="tag tag-accent">Supabase</span>
+            <span class="tag tag-amber">GitHub</span>
+            <span class="tag tag-amber">Vercel</span>
+            <span class="tag tag-success">Microsoft Word</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-primary" style="margin-bottom: 0.75rem;">Soft Skills &amp; Wawasan</span>
+          <h2 class="section-title">Pengalaman &amp; Keterampilan Baru</h2>
+          <ul style="color: var(--text-secondary); display: grid; gap: 0.6rem; margin-top: 0.5rem;">
+            <li><strong>Kerja Sama Tim:</strong> Kolaborasi 3 anggota dalam membangun Website Presensi Magang.</li>
+            <li><strong>Adaptasi Lintas Divisi:</strong> Bekerja di divisi Server serta diperbantukan ke bagian Arsip pada 13 Oktober 2026.</li>
+            <li><strong>Wawasan Kelembagaan:</strong> Memahami tata kelola kinerja instansi pemerintah melalui workshop SAKIP dan alur sertifikasi diklat.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Kesulitan dan Cara Mengatasinya -->
+      <section class="card reveal">
+        <span class="tag tag-amber" style="margin-bottom: 0.75rem;">Problem Solving</span>
+        <h2 class="section-title">Kesulitan dan Cara Mengatasinya</h2>
+        <div class="grid-3" style="margin-top: 1rem;">
+          <div class="card" style="background: var(--bg-surface-alt);">
+            <h4 style="margin-bottom: 0.35rem;">Sinkronisasi Kode di GitHub</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">
+              <strong>Solusi:</strong> Membagi folder komponen per peran secara jelas, rutin melakukan <em>pull</em> sebelum mengedit, dan koordinasi singkat tim.
+            </p>
+          </div>
+          <div class="card" style="background: var(--bg-surface-alt);">
+            <h4 style="margin-bottom: 0.35rem;">Validasi Lokasi &amp; Selfie</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">
+              <strong>Solusi:</strong> Menguji fitur <em>geolocation</em> dan kamera pada layar desktop maupun smartphone serta menambahkan indikator status radius kantor.
+            </p>
+          </div>
+          <div class="card" style="background: var(--bg-surface-alt);">
+            <h4 style="margin-bottom: 0.35rem;">Manajemen Waktu Tugas</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">
+              <strong>Solusi:</strong> Menyusun prioritas harian agar proyek website dan tugas operasional (sertifikat, dokumentasi, arsip, SAKIP) selesai tepat waktu.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="page-pager">
+        <a href="dokumentasi.html" class="btn btn-outline">← Dokumentasi</a>
+        <a href="index.html" class="btn btn-primary">Kembali ke Beranda ⌂</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>SMKN 20 Jakarta</strong> &bull; Gilang Dianta Ramadhan (XI RPL / NIS 14438) &bull; 2026</div>
+      <div>Kontak: gilang.dianta@example.sch.id &bull; Pusdiklat BPS RI</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
